@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: process-flow-diagrams
+  description: >
+    PlantUML diagrams documenting the business analysis process flows.
+  tags:
+    - documentation
+    - plantuml
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  owner: team-business-analysts
+  lifecycle: experimental

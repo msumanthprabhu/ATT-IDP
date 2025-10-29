@@ -1,0 +1,10 @@
+site_name My Service Docs
+site_description Technical documentation for My Service
+
+nav
+  - Overview index.md
+  - Architecture architecture.md
+  - API api.md
+
+plugins
+  - techdocs-core
